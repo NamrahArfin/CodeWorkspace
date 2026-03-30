@@ -19,7 +19,9 @@ function App() {
     <ErrorBoundary>
       <Container>
         <Header>
-          <img src={monacoReactLogo} alt="Monaco React" height={32} />
+          <span style={{ fontSize: '20px', fontWeight: 'bold', color: '#007acc' }}>
+  CodeWorkspace
+</span>
           <Actions>
             <Button
               onClick={() => setEditorMode(EditorMode.Editor)}
@@ -34,7 +36,7 @@ function App() {
               Diff Editor
             </Button>
             <GitHubButton
-              onClick={() => window.open('https://github.com/suren-atoyan/monaco-react', '_blank')}
+              onClick={() => window.open('https://github.com/NamrahArfin', '_blank')}
             >
               <img src={githubMarkIcon} alt="GitHub" />
             </GitHubButton>
